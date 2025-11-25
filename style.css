@@ -1,0 +1,148 @@
+*{
+padding: 0;
+margin: 0;
+}
+.header{
+background-image:url('wallpaper.jpg');
+background-size:cover ;
+background-position: center;
+background-attachment:fixed;
+color: #fff ;
+}
+.active img{
+width:20%;
+height:15%;        
+}
+.navbar{
+display: block;
+color: #fff;
+}
+.text{
+text-align: center;
+color: #fff;
+padding-top: 100px;
+padding-bottom:250px;
+}
+.eat{
+padding-top:50px;
+padding-bottom:50px;
+padding-left: 50px;
+padding-right: 50px;
+
+} 
+
+.header{
+          padding-left: 100px;
+          padding-right: 100px;
+          padding-top: 10px;
+}
+.card-body{
+          padding-left: 100px;
+          padding-right: 100px;
+          padding-top: 200px;
+          padding-bottom: 200px;
+}
+.carousel-item img {
+          width: 100%;
+          height: auto;
+      }
+      .banner{
+        height:80%;
+        background-image: url('slides2.jpg');
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+        padding: 14%;
+     }
+     .banner-higlights{
+        padding: 70px 0;
+        background:lightsteelblue;
+        text-align: center;
+        color:black;
+     }
+     .booking-btn{
+        width:100px;
+               padding: 8px 0;
+               outline:none;
+               border:2px solid #fff;
+               border-radius: 50px;
+               background-image:"logo5.png" ;
+               color:black;
+               float: right;
+               margin-top: 20px;
+     }
+     .user-feedback{
+        padding: 100px 0;
+        background-image: url('download (1).jpeg');
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+    color:#fff;
+     }
+     .user-review{
+        text-align: center;
+        box-shadow: #6495ed;
+        padding-bottom: 50px;
+     }
+     .user-review p{
+        padding: 50px 10px 10px;
+     }
+     .user-feedback img{
+        width:60px;
+        height: 60px;
+        border-radius: 50%;
+        position: relative;
+        margin: -30px 0 20px 40%;
+     }
+     .user-review p ::before{
+        content:'\201d';
+        display:block;
+        position: absolute;
+        font-size: 100px;
+        text-decoration-color: aquamarine;
+        font-family: sans-serif;
+        left: 44%;
+        top:-20px;
+      }
+      .footer{
+        padding: 100px 20px 50px;
+        background-image: linear-gradient(#f1fd10,#c20a9a);
+        color:#fff;
+        background-attachment: fixed;
+     }
+     .footer-logo{
+        width:150px;
+        margin-top: 15px;
+        margin-bottom: ;
+     }
+     .footer h4{
+        text-align: left;
+        margin-top: 15px;
+        margin-bottom: 25px;
+     }
+     .footer p{
+        font-size: 12px;
+        text-align: justify;
+        padding-right: 35px;
+     }
+     .footer .row .fa{
+        padding-right: 20px;
+        font-size: 15px;
+     }
+     .footer hr{
+        margin-top: 30px;
+        background:black;
+     }
+     .fa-heart{
+        margin 0 5px;
+        color:#f44336;
+     }
+     .footer .copyright{
+        text-align: center;
+     }
+.logo1.png{
+    width:150px;
+        margin-top: 15px;
+        margin-bottom: ;
+}
+
